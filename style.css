@@ -133,3 +133,6 @@ footer a { color: var(--muted); }
 .btn.small { padding: 7px 18px; font-size: .9rem; box-shadow: none; }
 .back { margin-top: 28px; }
 section[hidden] { display: none; }
+.chip.live { border-style: solid; }
+.chip.live a { color: var(--gold); text-decoration: none; }
+.chip.live a:hover, .chip.live a:focus-visible { text-decoration: underline; }

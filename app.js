@@ -78,9 +78,19 @@
     fill($("#newsList"), window.NEWS.slice(0, 2));
     fill($("#archiveList"), window.NEWS.slice(0, 20));
 
+    var SOCIAL = ["https://t.me/AstrologBoom", null];
     [["#soc1", 0], ["#soc2", 1]].forEach(function (p) {
-      var c = $(p[0]); c.textContent = t.social[p[1]];
-      c.appendChild(el("small", null, t.soon));
+      var c = $(p[0]), url = SOCIAL[p[1]];
+      c.textContent = "";
+      c.classList.toggle("live", !!url);
+      if (url) {
+        var link = el("a", null, t.social[p[1]]);
+        link.href = url; link.target = "_blank"; link.rel = "noopener";
+        c.appendChild(link);
+      } else {
+        c.textContent = t.social[p[1]];
+        c.appendChild(el("small", null, t.soon));
+      }
     });
   }
 
