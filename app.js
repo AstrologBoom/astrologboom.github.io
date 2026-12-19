@@ -78,6 +78,9 @@
     fill($("#newsList"), window.NEWS.slice(0, 2));
     fill($("#archiveList"), window.NEWS.slice(0, 20));
 
+    var ob = $("#orderBtn"); if (ob && window.SITE_CONFIG) ob.href = window.SITE_CONFIG.bot;
+    if (window.renderForm) window.renderForm(lang);
+
     var SOCIAL = ["https://t.me/AstrologBoom", null];
     [["#soc1", 0], ["#soc2", 1]].forEach(function (p) {
       var c = $(p[0]), url = SOCIAL[p[1]];
