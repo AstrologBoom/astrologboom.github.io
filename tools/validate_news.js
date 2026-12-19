@@ -3,6 +3,7 @@ global.window = {};
 require("../content.js");
 const N = window.NEWS, L = ["uk", "ru", "en"], errs = [];
 if (!Array.isArray(N) || !N.length) errs.push("NEWS пуст");
+if (N.length > 20) errs.push("записей больше 20: удалить самые старые (в конце массива)");
 N.forEach((n, i) => {
   const p = "запись " + (i + 1) + ": ";
   if (!/^\d{4}-\d{2}-\d{2}$/.test(n.date || "")) errs.push(p + "дата");

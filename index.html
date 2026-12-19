@@ -57,8 +57,17 @@
   </section>
 
   <section id="news">
-    <h2 data-i18n="newsTitle"></h2>
+    <div class="sec-head">
+      <h2 data-i18n="newsTitle"></h2>
+      <a class="btn small" href="#archive" data-i18n="archiveBtn"></a>
+    </div>
     <div class="news" id="newsList"></div>
+  </section>
+
+  <section id="archive" hidden>
+    <h2 data-i18n="archiveTitle"></h2>
+    <div class="news" id="archiveList"></div>
+    <p class="back"><a class="btn" href="#news" data-i18n="backBtn"></a></p>
   </section>
 
   <section id="order">

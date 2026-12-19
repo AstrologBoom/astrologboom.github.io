@@ -127,3 +127,9 @@ footer { max-width: 1040px; margin: 72px auto 0; padding: 28px clamp(16px, 5vw, 
 footer a { color: var(--muted); }
 
 .news p + p { margin-top: 10px; }
+
+.sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 14px; }
+.sec-head h2 { margin: 0; }
+.btn.small { padding: 7px 18px; font-size: .9rem; box-shadow: none; }
+.back { margin-top: 28px; }
+section[hidden] { display: none; }

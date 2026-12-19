@@ -62,17 +62,21 @@
       var d = el("div"); d.appendChild(el("dt", null, c[0])); d.appendChild(el("dd", null, c[1])); m.appendChild(d);
     });
 
-    var list = $("#newsList"); list.textContent = "";
-    if (!window.NEWS.length) list.appendChild(el("p", "lead", t.newsEmpty));
-    window.NEWS.forEach(function (n) {
-      var a = el("article"), tm = el("time", null, new Date(n.date + "T12:00:00").toLocaleDateString(LOCALES[lang], { day: "numeric", month: "long", year: "numeric" }));
-      tm.setAttribute("datetime", n.date);
-      var h = el("h3", null, n.title[lang]);
-      if (n.test) h.appendChild(el("span", "tag", t.newsTest));
-      a.appendChild(tm); a.appendChild(h);
-      n.text[lang].split(/\n\s*\n/).forEach(function (para) { a.appendChild(el("p", null, para)); });
-      list.appendChild(a);
-    });
+    function fill(list, items) {
+      list.textContent = "";
+      if (!items.length) list.appendChild(el("p", "lead", t.newsEmpty));
+      items.forEach(function (n) {
+        var art = el("article"), tm = el("time", null, new Date(n.date + "T12:00:00").toLocaleDateString(LOCALES[lang], { day: "numeric", month: "long", year: "numeric" }));
+        tm.setAttribute("datetime", n.date);
+        var h = el("h3", null, n.title[lang]);
+        if (n.test) h.appendChild(el("span", "tag", t.newsTest));
+        art.appendChild(tm); art.appendChild(h);
+        n.text[lang].split(/\n\s*\n/).forEach(function (para) { art.appendChild(el("p", null, para)); });
+        list.appendChild(art);
+      });
+    }
+    fill($("#newsList"), window.NEWS.slice(0, 2));
+    fill($("#archiveList"), window.NEWS.slice(0, 20));
 
     [["#soc1", 0], ["#soc2", 1]].forEach(function (p) {
       var c = $(p[0]); c.textContent = t.social[p[1]];
@@ -87,6 +91,21 @@
     });
   });
   render(pickLang());
+
+  // Режим «Архив новостей»: #archive показывает только архив, любой другой адрес — основную страницу
+  function view() {
+    var arch = location.hash === "#archive";
+    document.querySelectorAll("main > section").forEach(function (s) {
+      s.hidden = s.id === "archive" ? !arch : arch;
+    });
+    if (arch) window.scrollTo(0, 0);
+    else if (location.hash.length > 1) {
+      var target = document.getElementById(location.hash.slice(1));
+      if (target) target.scrollIntoView();
+    }
+  }
+  addEventListener("hashchange", view);
+  view();
 
   // Звёзды
   var cv = $("#stars"), ctx = cv.getContext("2d"), stars = [], W, H;
