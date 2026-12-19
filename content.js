@@ -166,4 +166,19 @@ window.I18N = {
 
 // Новости: новые сверху. Абзацы в text разделяются пустой строкой (\n\n).
 // kind: "sky" (небесное событие, расчёт) | "culture" (культура и исследования). test: true — тестовая запись.
-window.NEWS = [];
+window.NEWS = [
+  {
+    date: "2026-12-19",
+    kind: "sky",
+    title: {
+      uk: "Сонце входить у Козеріг: зимове сонцестояння 21 грудня",
+      ru: "Солнце входит в Козерог: зимнее солнцестояние 21 декабря",
+      en: "The Sun enters Capricorn: winter solstice on 21 December"
+    },
+    text: {
+      uk: "Згідно з розрахунками, Сонце перейде в знак Козерога 21 грудня о 22:50 за київським часом. Цей момент збігається із зимовим сонцестоянням: для північної півкулі це найкоротший день і найдовша ніч у році, після чого світловий день поступово зростає.\n\nДалі в календарі неба: повня настане 24 грудня о 03:28 за київським часом, приблизно на 2° Раку. А 25 грудня о 20:22 Меркурій також перейде в Козеріг.\n\nВ астрології вхід Сонця в Козеріг традиційно вважається початком зимового сезону та символічною точкою «повороту до світла». Козеріг у цій традиції пов'язують із темами структури, терпіння й довгих термінів. Це мова символів і культурна традиція, а не наукове твердження.",
+      ru: "По расчётам, Солнце перейдёт в знак Козерога 21 декабря в 22:50 по киевскому времени. Этот момент совпадает с зимним солнцестоянием: для северного полушария это самый короткий день и самая длинная ночь в году, после чего световой день постепенно прибавляется.\n\nДальше в календаре неба: полнолуние наступит 24 декабря в 03:28 по киевскому времени, примерно на 2° Рака. А 25 декабря в 20:22 Меркурий тоже перейдёт в Козерог.\n\nВ астрологии вход Солнца в Козерог традиционно считается началом зимнего сезона и символической точкой «поворота к свету». Козерога в этой традиции связывают с темами структуры, терпения и долгих сроков. Это язык символов и культурная традиция, а не научное утверждение.",
+      en: "According to calculations, the Sun moves into the sign of Capricorn on 21 December at 22:50 Kyiv time. The moment coincides with the winter solstice: in the Northern Hemisphere it is the shortest day and longest night of the year, after which daylight slowly grows.\n\nFurther along the sky calendar: the full moon arrives on 24 December at 03:28 Kyiv time, at about 2° of Cancer. On 25 December at 20:22, Mercury also enters Capricorn.\n\nIn astrology, the Sun's entry into Capricorn is traditionally seen as the start of the winter season and a symbolic turn toward the light. In this tradition Capricorn is linked with themes of structure, patience and long timescales. This is a language of symbols and a cultural tradition, not a scientific claim."
+    }
+  }
+];
