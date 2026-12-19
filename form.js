@@ -13,43 +13,43 @@
       title: "Форма замовлення", lead: "Заповніть форму, і ми відповімо у робочий час. Або замовте через Telegram-бота — анкета там та сама.",
       name: "Ім'я (як до вас звертатися)", date: "Дата народження", time: "Час народження", timeUnknown: "Не знаю точного часу",
       place: "Місце народження (місто, країна)", placeHint: "Почніть вводити назву й оберіть зі списку.", placeOk: "Місце знайдено", placeNone: "Не знайдено — буде надіслано так, як введено.", placeKeep: "Залишити як введено", placeBusy: "Шукаємо…",
-      events: "Значущі події життя", eventsHint: "Дати подій допомагають перевірити й уточнити дані, особливо час народження. Бажано 5–10 подій; можна пропустити. Дата: ДД.ММ.РРРР, ММ.РРРР або рік.",
+      events: "Значущі події життя", eventsHint: "Дати подій допомагають перевірити й уточнити дані, особливо час народження. Бажано 5–10 подій; можна пропустити. Оберіть дату в календарі.",
       evDate: "Дата події", evType: "Тип події", evNote: "Опишіть коротко", evAdd: "+ Додати подію", evRemove: "Видалити",
       types: "Напрями роботи", price: function (n, p) { return "Обрано напрямів: " + n + ". До сплати: " + p + " євро"; }, priceRule: "1–2 напрями — 100 євро, кожен наступний +20 євро.",
-      period: "Період прогнозу (наприклад, 2027)", question: "Конкретні питання (необов'язково)",
+      period: "Період прогнозу", periodFrom: "З", periodTo: "По", month: "Місяць", year: "Рік", question: "Конкретні питання (необов'язково)",
       contact: "Як з вами зв'язатися", email: "Email", telegram: "Telegram (нік без @)", contactHint: "Достатньо одного контакту.",
       consent: "Я погоджуюся на обробку моїх даних для виконання замовлення. ", policy: "Політика конфіденційності",
       send: "Надіслати заявку", sending: "Надсилаємо…",
       ok: function (id, p) { return "Дякуємо! Заявку № " + id + " прийнято. Вартість — " + p + " євро. Ми відповімо у робочий час (пн–пт, 10:00–18:00 за київським часом), підтвердимо обсяг і домовимося про оплату."; },
-      err: { required: "Заповніть обов'язкові поля.", date: "Перевірте дату народження.", time: "Вкажіть час народження або позначте «Не знаю».", types: "Оберіть хоча б один напрям.", contact: "Вкажіть email або Telegram.", consent: "Потрібна згода на обробку даних.", event: "Перевірте дати подій: вони мають бути не раніше народження й не в майбутньому.", limit: "Забагато заявок. Спробуйте завтра.", net: "Не вдалося надіслати. Спробуйте ще раз або замовте через Telegram-бота.", fmt: "Приклад: 15.06.2010, 06.2010 або 2010" }
+      err: { required: "Заповніть обов'язкові поля.", date: "Перевірте дату народження.", time: "Вкажіть час народження або позначте «Не знаю».", types: "Оберіть хоча б один напрям.", contact: "Вкажіть email або Telegram.", period: "Вкажіть початок і кінець періоду повністю або залиште порожнім.", periodOrder: "Кінець періоду не може бути раніше початку.", consent: "Потрібна згода на обробку даних.", event: "Перевірте дати подій: вони мають бути не раніше народження й не в майбутньому.", limit: "Забагато заявок. Спробуйте завтра.", net: "Не вдалося надіслати. Спробуйте ще раз або замовте через Telegram-бота.", fmt: "Приклад: 15.06.2010, 06.2010 або 2010" }
     },
     ru: {
       title: "Форма заказа", lead: "Заполните форму, и мы ответим в рабочее время. Или закажите через Telegram-бота — анкета там та же.",
       name: "Имя (как к вам обращаться)", date: "Дата рождения", time: "Время рождения", timeUnknown: "Не знаю точного времени",
       place: "Место рождения (город, страна)", placeHint: "Начните вводить название и выберите из списка.", placeOk: "Место найдено", placeNone: "Не найдено — будет отправлено как введено.", placeKeep: "Оставить как введено", placeBusy: "Ищем…",
-      events: "Значимые события жизни", eventsHint: "Даты событий помогают проверить и уточнить данные, особенно время рождения. Желательно 5–10 событий; можно пропустить. Дата: ДД.ММ.ГГГГ, ММ.ГГГГ или год.",
+      events: "Значимые события жизни", eventsHint: "Даты событий помогают проверить и уточнить данные, особенно время рождения. Желательно 5–10 событий; можно пропустить. Выберите дату в календаре.",
       evDate: "Дата события", evType: "Тип события", evNote: "Опишите коротко", evAdd: "+ Добавить событие", evRemove: "Удалить",
       types: "Направления работы", price: function (n, p) { return "Выбрано направлений: " + n + ". К оплате: " + p + " евро"; }, priceRule: "1–2 направления — 100 евро, каждое следующее +20 евро.",
-      period: "Период прогноза (например, 2027)", question: "Конкретные вопросы (необязательно)",
+      period: "Период прогноза", periodFrom: "С", periodTo: "По", month: "Месяц", year: "Год", question: "Конкретные вопросы (необязательно)",
       contact: "Как с вами связаться", email: "Email", telegram: "Telegram (ник без @)", contactHint: "Достаточно одного контакта.",
       consent: "Я согласен на обработку моих данных для выполнения заказа. ", policy: "Политика конфиденциальности",
       send: "Отправить заявку", sending: "Отправляем…",
       ok: function (id, p) { return "Спасибо! Заявка № " + id + " принята. Стоимость — " + p + " евро. Мы ответим в рабочее время (пн–пт, 10:00–18:00 по киевскому времени), подтвердим объём и договоримся об оплате."; },
-      err: { required: "Заполните обязательные поля.", date: "Проверьте дату рождения.", time: "Укажите время рождения или отметьте «Не знаю».", types: "Выберите хотя бы одно направление.", contact: "Укажите email или Telegram.", consent: "Нужно согласие на обработку данных.", event: "Проверьте даты событий: они должны быть не раньше рождения и не в будущем.", limit: "Слишком много заявок. Попробуйте завтра.", net: "Не удалось отправить. Попробуйте ещё раз или закажите через Telegram-бота.", fmt: "Пример: 15.06.2010, 06.2010 или 2010" }
+      err: { required: "Заполните обязательные поля.", date: "Проверьте дату рождения.", time: "Укажите время рождения или отметьте «Не знаю».", types: "Выберите хотя бы одно направление.", contact: "Укажите email или Telegram.", period: "Укажите начало и конец периода полностью или оставьте пустым.", periodOrder: "Конец периода не может быть раньше начала.", consent: "Нужно согласие на обработку данных.", event: "Проверьте даты событий: они должны быть не раньше рождения и не в будущем.", limit: "Слишком много заявок. Попробуйте завтра.", net: "Не удалось отправить. Попробуйте ещё раз или закажите через Telegram-бота.", fmt: "Пример: 15.06.2010, 06.2010 или 2010" }
     },
     en: {
       title: "Order form", lead: "Fill in the form and we will reply during working hours. Or order through the Telegram bot; the questions are the same.",
       name: "Name (how we should address you)", date: "Date of birth", time: "Time of birth", timeUnknown: "I don't know the exact time",
       place: "Place of birth (city, country)", placeHint: "Start typing a name and choose from the list.", placeOk: "Place found", placeNone: "Not found; it will be sent as typed.", placeKeep: "Keep as typed", placeBusy: "Searching…",
-      events: "Significant life events", eventsHint: "Event dates help to check and refine the data, especially the birth time. 5\u201310 events are best; you may skip. Date: DD.MM.YYYY, MM.YYYY or a year.",
+      events: "Significant life events", eventsHint: "Event dates help to check and refine the data, especially the birth time. 5\u201310 events are best; you may skip. Choose the date in the calendar.",
       evDate: "Event date", evType: "Event type", evNote: "Describe briefly", evAdd: "+ Add an event", evRemove: "Delete",
       types: "Areas of work", price: function (n, p) { return "Areas chosen: " + n + ". To pay: " + p + " euro"; }, priceRule: "1\u20132 areas \u2014 100 euro, each further area +20 euro.",
-      period: "Forecast period (for example, 2027)", question: "Specific questions (optional)",
+      period: "Forecast period", periodFrom: "From", periodTo: "To", month: "Month", year: "Year", question: "Specific questions (optional)",
       contact: "How to reach you", email: "Email", telegram: "Telegram (username without @)", contactHint: "One contact is enough.",
       consent: "I agree to the processing of my data to carry out the order. ", policy: "Privacy policy",
       send: "Send the request", sending: "Sending…",
       ok: function (id, p) { return "Thank you! Request No. " + id + " is received. The price is " + p + " euro. We will reply during working hours (Mon\u2013Fri, 10:00\u201318:00 Kyiv time), confirm the scope and agree on payment."; },
-      err: { required: "Please fill in the required fields.", date: "Check the date of birth.", time: "Enter the birth time or tick \u201cI don't know\u201d.", types: "Choose at least one area.", contact: "Enter an email or a Telegram username.", consent: "Consent to data processing is required.", event: "Check the event dates: not earlier than birth and not in the future.", limit: "Too many requests. Please try tomorrow.", net: "Could not send. Try again or order through the Telegram bot.", fmt: "Example: 15.06.2010, 06.2010 or 2010" }
+      err: { required: "Please fill in the required fields.", date: "Check the date of birth.", time: "Enter the birth time or tick \u201cI don't know\u201d.", types: "Choose at least one area.", contact: "Enter an email or a Telegram username.", period: "Fill in the start and the end of the period, or leave it empty.", periodOrder: "The end of the period cannot be earlier than the start.", consent: "Consent to data processing is required.", event: "Check the event dates: not earlier than birth and not in the future.", limit: "Too many requests. Please try tomorrow.", net: "Could not send. Try again or order through the Telegram bot.", fmt: "Example: 15.06.2010, 06.2010 or 2010" }
     }
   };
 
@@ -83,6 +83,7 @@
   var time = el("input", { id: "f-time", type: "time" });
   var unk = el("input", { id: "f-unk", type: "checkbox" });
   var unkL = el("label", { "class": "chk", "for": "f-unk" }); unkL.appendChild(unk); var unkT = el("span"); unkT.setAttribute("data-f", "timeUnknown"); unkL.appendChild(unkT);
+  date.addEventListener("change", function () { S.events.forEach(function (r) { r._f.d.min = date.value || "1900-01-01"; }); });
   unk.addEventListener("change", function () { time.disabled = unk.checked; if (unk.checked) time.value = ""; });
   var row = el("div", { "class": "row2" });
   row.appendChild(field("date", date)); var tw = field("time", time); tw.appendChild(unkL); row.appendChild(tw);
@@ -127,7 +128,7 @@
   function addEvent() {
     if (S.events.length >= 15) return;
     var r = el("div", { "class": "ev" });
-    var d = el("input", { type: "text", maxlength: "10", inputmode: "numeric", "class": "ev-d" });
+    var d = el("input", { type: "date", "class": "ev-d", min: date.value || "1900-01-01", max: date.max });
     var t = el("select", { "class": "ev-t" });
     var n = el("input", { type: "text", maxlength: "120", "class": "ev-n" }); n.hidden = true;
     var x = el("button", { type: "button", "class": "ev-x" }); x.setAttribute("data-f", "evRemove");
@@ -151,9 +152,26 @@
   function chosen() { return tBoxes.filter(function (b) { return b.c.checked; }).map(function (b) { return b.c.value; }); }
   function showPrice() { var n = chosen().length; priceOut.textContent = F[lang].price(n, price(n)); }
 
-  var period = el("input", { id: "f-period", type: "text", maxlength: "100" });
-  var question = el("textarea", { id: "f-q", rows: "3", maxlength: "1500" });
-  form.appendChild(field("period", period)); form.appendChild(field("question", question));
+    var question = el("textarea", { id: "f-q", rows: "3", maxlength: "1500" });
+  var pBox = el("div", { "class": "fld" }), pLab = el("label"); pLab.setAttribute("data-f", "period"); pBox.appendChild(pLab);
+  var pRow = el("div", { "class": "prow" }), PS = {};
+  [["from", "periodFrom"], ["to", "periodTo"]].forEach(function (x) {
+    var w = el("span", { "class": "pl" }); w.setAttribute("data-f", x[1]);
+    var m = el("select", { id: "f-p" + x[0] + "-m", "aria-label": "month" }), y = el("select", { id: "f-p" + x[0] + "-y", "aria-label": "year" });
+    PS[x[0]] = { m: m, y: y }; pRow.appendChild(w); pRow.appendChild(m); pRow.appendChild(y);
+  });
+  pBox.appendChild(pRow); form.appendChild(pBox); form.appendChild(field("question", question));
+  function fillPeriod() {
+    var t = F[lang], cy = new Date().getFullYear();
+    ["from", "to"].forEach(function (k) {
+      var m = PS[k].m, y = PS[k].y, mv = m.value, yv = y.value;
+      m.textContent = ""; y.textContent = "";
+      m.appendChild(el("option", { value: "" }, t.month)); y.appendChild(el("option", { value: "" }, t.year));
+      for (var i = 0; i < 12; i++) m.appendChild(el("option", { value: String(i + 1) }, new Date(2000, i, 1).toLocaleString({ uk: "uk-UA", ru: "ru-RU", en: "en-GB" }[lang], { month: "long" })));
+      for (var j = cy - 1; j <= cy + 10; j++) y.appendChild(el("option", { value: String(j) }, String(j)));
+      m.value = mv; y.value = yv;
+    });
+  }
 
   var cBox = el("fieldset", { "class": "grp" }), cLeg = el("legend"); cLeg.setAttribute("data-f", "contact");
   var email = el("input", { id: "f-email", type: "email", maxlength: "120", autocomplete: "email" });
@@ -185,25 +203,13 @@
       var cur = r._f.t.value; r._f.t.textContent = "";
       EV_KEYS.forEach(function (k, i) { var o = el("option", { value: k }, EV[lang][i]); r._f.t.appendChild(o); });
       if (cur) r._f.t.value = cur;
-      r._f.d.placeholder = t.evDate; r._f.n.placeholder = t.evNote;
+      r._f.d.title = t.evDate; r._f.n.placeholder = t.evNote;
     });
-    showPrice();
+    fillPeriod(); showPrice();
   }
 
   // --- проверка и отправка ---
   function pad(n) { return String(n).padStart(2, "0"); }
-  function evDate(s, birth) { // birth: [y,m,d]; возвращает строку или null
-    s = s.trim(); var m, y, mo = 0, d = 0;
-    if ((m = /^(\d{1,2})[.\/-](\d{1,2})[.\/-](\d{4})$/.exec(s))) { d = +m[1]; mo = +m[2]; y = +m[3]; }
-    else if ((m = /^(\d{1,2})[.\/-](\d{4})$/.exec(s))) { mo = +m[1]; y = +m[2]; }
-    else if ((m = /^(\d{4})$/.exec(s))) { y = +m[1]; } else return null;
-    if (mo && (mo < 1 || mo > 12)) return null;
-    if (d) { var dt = new Date(Date.UTC(y, mo - 1, d)); if (dt.getUTCDate() !== d || dt.getUTCMonth() !== mo - 1) return null; }
-    var now = new Date(), nk = [now.getFullYear(), now.getMonth() + 1, now.getDate()], k = [y, mo, d], prec = d ? 3 : mo ? 2 : 1;
-    function cmp(a, b) { for (var i = 0; i < prec; i++) if (a[i] !== b[i]) return a[i] < b[i] ? -1 : 1; return 0; }
-    if (cmp(k, birth) < 0 || cmp(k, nk) > 0) return null;
-    return d ? pad(d) + "." + pad(mo) + "." + y : mo ? pad(mo) + "." + y : String(y);
-  }
   function fail(key) { msg.className = "msg bad"; msg.textContent = F[lang].err[key]; return false; }
 
   form.addEventListener("submit", function (ev) {
@@ -217,8 +223,15 @@
     var evs = [];
     for (var i = 0; i < S.events.length; i++) {
       var f = S.events[i]._f; if (!f.d.value.trim()) continue;
-      var dd = evDate(f.d.value, bp); if (!dd) return fail("event");
-      evs.push({ date: dd, type: f.t.value, note: f.t.value === "other" ? f.n.value.trim() : "" });
+      var ev = f.d.value;
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(ev) || ev < date.value || ev > date.max) return fail("event");
+      evs.push({ date: ev.slice(8) + "." + ev.slice(5, 7) + "." + ev.slice(0, 4), type: f.t.value, note: f.t.value === "other" ? f.n.value.trim() : "" });
+    }
+    var pfm = PS.from.m.value, pfy = PS.from.y.value, ptm = PS.to.m.value, pty = PS.to.y.value, periodStr = "";
+    if (pfm || pfy || ptm || pty) {
+      if (!(pfm && pfy && ptm && pty)) return fail("period");
+      if (+pty * 12 + +ptm < +pfy * 12 + +pfm) return fail("periodOrder");
+      periodStr = pad(+pfm) + "." + pfy + " \u2013 " + pad(+ptm) + "." + pty;
     }
     var types = chosen(); if (!types.length) return fail("types");
     var em = email.value.trim(), tgv = tgram.value.trim().replace(/^@/, "");
@@ -230,7 +243,7 @@
       consent: true, website: hp.value, lang: lang, name: name.value.trim(),
       date: pad(bp[2]) + "." + pad(bp[1]) + "." + bp[0], time: unk.checked ? "" : time.value, timeUnknown: unk.checked,
       place: place.value.trim(), placeGeo: S.geo, events: evs, types: types,
-      period: period.value.trim(), question: question.value.trim(), email: emOk ? em : "", telegram: tgOk ? tgv : ""
+      period: periodStr, question: question.value.trim(), email: emOk ? em : "", telegram: tgOk ? tgv : ""
     };
     send.disabled = true; send.textContent = t.sending; msg.className = "msg"; msg.textContent = "";
     fetch(CFG.api + "/api/form", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) })
