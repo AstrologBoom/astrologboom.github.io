@@ -125,3 +125,5 @@ footer { max-width: 1040px; margin: 72px auto 0; padding: 28px clamp(16px, 5vw, 
 .btn.off:hover { transform: none; }
 .note { color: var(--muted); font-size: .88rem; }
 footer a { color: var(--muted); }
+
+.news p + p { margin-top: 10px; }

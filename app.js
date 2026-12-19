@@ -69,7 +69,8 @@
       tm.setAttribute("datetime", n.date);
       var h = el("h3", null, n.title[lang]);
       if (n.test) h.appendChild(el("span", "tag", t.newsTest));
-      a.appendChild(tm); a.appendChild(h); a.appendChild(el("p", null, n.text[lang]));
+      a.appendChild(tm); a.appendChild(h);
+      n.text[lang].split(/\n\s*\n/).forEach(function (para) { a.appendChild(el("p", null, para)); });
       list.appendChild(a);
     });
 

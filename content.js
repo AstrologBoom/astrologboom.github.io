@@ -164,45 +164,35 @@ window.I18N = {
   }
 };
 
-// Новости: новые сверху. test: true — тестовая запись (будет заменена).
+// Новости: новые сверху. Абзацы в text разделяются пустой строкой (\n\n).
+// kind: "sky" (небесное событие, расчёт) | "culture" (культура и исследования). test: true — тестовая запись.
 window.NEWS = [
   {
-    date: "2026-12-19", test: true,
-    title: {
-      uk: "Сайт AstrologBoom відкрито",
-      ru: "Сайт AstrologBoom открыт",
-      en: "AstrologBoom is open"
+    "date": "2026-12-19",
+    "kind": "sky",
+    "title": {
+      "uk": "Сонце входить у Козеріг: зимове сонцестояння 21 грудня",
+      "ru": "Солнце входит в Козерог: зимнее солнцестояние 21 декабря",
+      "en": "The Sun enters Capricorn: the winter solstice on 21 December"
     },
-    text: {
-      uk: "Це перша сторінка проєкту. Тут з'являтимуться короткі матеріали про астрологію, пояснення методів і новини.",
-      ru: "Это первая страница проекта. Здесь будут появляться короткие материалы об астрологии, объяснения методов и новости.",
-      en: "This is the first page of the project. Short articles about astrology, explanations of methods and news will appear here."
+    "text": {
+      "uk": "21 грудня о 22:50 за київським часом Сонце входить у знак Козерога. Цей момент збігається із зимовим сонцестоянням: у Північній півкулі це найкоротший день і найдовша ніч року, після чого світловий день поступово зростає.\n\nВ астрології вхід Сонця в Козеріг відкриває зимовий сезон і традиційно пов'язується з темами відповідальності, структури та довгострокових цілей. Для багатьох це добра нагода підбити підсумки року й сформулювати плани.\n\nЗовсім скоро, 24 грудня о 03:28 за київським часом, настане повня в Раку (близько 2° знака). Символічно вона протиставляє Сонцю в Козерозі тему дому, родини й емоційного тепла.",
+      "ru": "21 декабря в 22:50 по киевскому времени Солнце входит в знак Козерога. Этот момент совпадает с зимним солнцестоянием: в Северном полушарии это самый короткий день и самая длинная ночь года, после чего световой день постепенно растёт.\n\nВ астрологии вход Солнца в Козерог открывает зимний сезон и традиционно связывается с темами ответственности, структуры и долгосрочных целей. Для многих это хороший повод подвести итоги года и сформулировать планы.\n\nСовсем скоро, 24 декабря в 03:28 по киевскому времени, наступит полнолуние в Раке (около 2° знака). Символически оно противопоставляет Солнцу в Козероге тему дома, семьи и эмоционального тепла.",
+      "en": "On 21 December at 22:50 Kyiv time the Sun enters the sign of Capricorn. The moment coincides with the winter solstice: in the Northern Hemisphere it is the shortest day and the longest night of the year, and after it daylight slowly grows.\n\nIn astrology the Sun's entry into Capricorn opens the winter season and is traditionally linked with responsibility, structure and long-term goals. For many people it is a good moment to review the year and shape plans.\n\nSoon after, on 24 December at 03:28 Kyiv time, comes the full Moon in Cancer (about 2° of the sign). Symbolically it sets the themes of home, family and emotional warmth against the Sun in Capricorn."
     }
   },
   {
-    date: "2026-12-18", test: true,
-    title: {
-      uk: "Як прочитати натальну карту: три перші кроки",
-      ru: "Как прочитать натальную карту: три первых шага",
-      en: "How to read a natal chart: three first steps"
+    "date": "2026-12-19",
+    "kind": "culture",
+    "title": {
+      "uk": "Берлін: виставку про витоки зодіаку продовжено до квітня 2027",
+      "ru": "Берлин: выставку о происхождении зодиака продлили до апреля 2027",
+      "en": "Berlin: the exhibition on the origins of the zodiac is extended to April 2027"
     },
-    text: {
-      uk: "Почніть із Сонця, Місяця й асцендента — вони дають загальний образ. Потім подивіться, у яких будинках стоять планети. І лише після цього переходьте до аспектів.",
-      ru: "Начните с Солнца, Луны и асцендента — они дают общий образ. Затем посмотрите, в каких домах стоят планеты. И только после этого переходите к аспектам.",
-      en: "Start with the Sun, the Moon and the ascendant: they give the general picture. Then see which houses the planets are in. Only after that move on to aspects."
-    }
-  },
-  {
-    date: "2026-12-17", test: true,
-    title: {
-      uk: "Транзити та дирекції: у чому різниця",
-      ru: "Транзиты и дирекции: в чём разница",
-      en: "Transits and directions: what is the difference"
-    },
-    text: {
-      uk: "Транзити — це реальні положення планет на небі зараз. Дирекції — символічне просування карти за правилом. Разом вони допомагають побачити період із двох боків.",
-      ru: "Транзиты — это реальные положения планет на небе сейчас. Дирекции — символическое продвижение карты по правилу. Вместе они помогают увидеть период с двух сторон.",
-      en: "Transits are the real positions of the planets in the sky now. Directions are a symbolic move of the chart by a rule. Together they let you see a period from two sides."
+    "text": {
+      "uk": "У Новому музеї (Neues Museum) у Берліні триває виставка «Доля в зірках. Витоки зодіаку». Вона відкрилася 21 березня 2026 року, а за повідомленням дослідницького проєкту ZODIAC при Вільному університеті Берліна її продовжено до 4 квітня 2027 року (спочатку називали 10 січня 2027 року).\n\nЕкспозицію підготували Єгипетський музей і Колекція папірусів, Музей Передньої Азії та проєкт ZODIAC, який очолює Матьє Оссендрейвер і який фінансує Європейська дослідницька рада. Античний зодіак показано в науковому й сучасному суспільному контексті — від Вавилону до Єгипту, Греції та Риму (приблизно 400 р. до н. е. — 400 р. н. е.). Частина предметів ніколи раніше не експонувалася.\n\nДослідники нагадують, що зодіак з'явився у Вавилонії в V столітті до н. е. і став поворотним моментом для астрономії та астрології: з того часу астрологія набула більш особистого характеру. Виставка буде цікава всім, хто хоче побачити, як виникла мова, якою ми користуємося й сьогодні.",
+      "ru": "В Новом музее (Neues Museum) в Берлине идёт выставка «Судьба в звёздах. Истоки зодиака». Она открылась 21 марта 2026 года, а по сообщению исследовательского проекта ZODIAC при Свободном университете Берлина её продлили до 4 апреля 2027 года (сначала называли 10 января 2027 года).\n\nЭкспозицию подготовили Египетский музей и Коллекция папирусов, Музей Передней Азии и проект ZODIAC, который возглавляет Матье Оссендрейвер и который финансирует Европейский исследовательский совет. Античный зодиак показан в научном и современном общественном контексте — от Вавилона до Египта, Греции и Рима (примерно 400 г. до н. э. — 400 г. н. э.). Часть предметов никогда раньше не выставлялась.\n\nИсследователи напоминают, что зодиак появился в Вавилонии в V веке до н. э. и стал поворотным моментом для астрономии и астрологии: с тех пор астрология приобрела более личный характер. Выставка будет интересна всем, кто хочет увидеть, как возник язык, которым мы пользуемся и сегодня.",
+      "en": "The exhibition “Destiny in the Stars. The Beginnings of the Zodiac” is on at the Neues Museum in Berlin. It opened on 21 March 2026, and according to the ZODIAC research project at Freie Universität Berlin it has been extended to 4 April 2027 (10 January 2027 was announced at first).\n\nThe show was prepared by the Egyptian Museum and Papyrus Collection, the Museum of the Ancient Near East and the ZODIAC project, led by Mathieu Ossendrijver and funded by the European Research Council. It presents the ancient zodiac in a scientific and a modern social context, from Babylonia to Egypt, Greece and Rome (roughly 400 BC to 400 AD). Some of the objects have never been shown before.\n\nThe researchers recall that the zodiac appeared in Babylonia in the 5th century BC and was a turning point for both astronomy and astrology: from then on astrology became more personal. The exhibition is for anyone who wants to see how the language we still use today came about."
     }
   }
 ];
