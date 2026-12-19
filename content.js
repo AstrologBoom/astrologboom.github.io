@@ -169,6 +169,20 @@ window.I18N = {
 window.NEWS = [
   {
     date: "2026-12-19",
+    kind: "culture",
+    title: {
+      uk: "У Берліні триває виставка про витоки зодіаку «Доля в зорях»",
+      ru: "В Берлине идёт выставка о происхождении зодиака «Судьба в звёздах»",
+      en: "Berlin exhibition on the origins of the zodiac, “Destiny in the Stars”, is on view"
+    },
+    text: {
+      uk: "У Новому музеї (Neues Museum) на Музейному острові в Берліні з 21 березня 2026 року триває виставка «Доля в зорях. Витоки зодіаку». За повідомленням Державних музеїв Берліна, вона розповідає про історію й значення зодіаку від Вавилону до Єгипту та греко-римського світу, а серед експонатів — предмети з берлінських зібрань, деякі з яких раніше не показували.\n\nДату завершення різні організаторські сторінки наразі вказують по-різному: у повідомленні музеїв — 10 січня 2027 року, а на сторінці проєкту ZODIAC Вільного університету Берліна — квітень 2027 року. Тому перед візитом варто звірити дату на офіційному сайті музею.\n\nДля астрології ця тема важлива тим, що зодіак виріс із давніх спостережень неба та календарних систем. Виставка дає змогу побачити, як стародавні культури зв'язували небо, час і людські уявлення про долю — як історію ідей, а не доказ астрологічних тверджень.",
+      ru: "В Новом музее (Neues Museum) на Музейном острове в Берлине с 21 марта 2026 года идёт выставка «Судьба в звёздах. Истоки зодиака». По сообщению Государственных музеев Берлина, она рассказывает об истории и значении зодиака от Вавилона до Египта и греко-римского мира, а среди экспонатов — предметы из берлинских собраний, часть которых раньше не показывали.\n\nДату окончания разные страницы организаторов пока указывают по-разному: в сообщении музеев — 10 января 2027 года, а на странице проекта ZODIAC Свободного университета Берлина — апрель 2027 года. Поэтому перед визитом стоит сверить дату на официальном сайте музея.\n\nДля астрологии эта тема важна тем, что зодиак вырос из древних наблюдений за небом и календарных систем. Выставка позволяет увидеть, как древние культуры связывали небо, время и представления о судьбе — как историю идей, а не доказательство астрологических утверждений.",
+      en: "At the Neues Museum on Museum Island in Berlin, the exhibition “Destiny in the Stars: The Beginnings of the Zodiac” has been open since 21 March 2026. According to the Staatliche Museen zu Berlin, it follows the history and meaning of the zodiac from Babylonia to Egypt and the Greco-Roman world, with objects from Berlin collections, some of them never shown before.\n\nThe closing date is currently given differently by organiser pages: the museums' own announcement says 10 January 2027, while the ZODIAC project page of Freie Universität Berlin mentions April 2027. It is worth checking the museum's official website before planning a visit.\n\nFor astrology the subject matters because the zodiac grew out of ancient sky observation and calendar systems. The show lets visitors see how early cultures linked the heavens, time and ideas of fate: a history of ideas, not proof of astrological claims."
+    }
+  },
+  {
+    date: "2026-12-19",
     kind: "sky",
     title: {
       uk: "Сонце входить у Козеріг: зимове сонцестояння 21 грудня",
