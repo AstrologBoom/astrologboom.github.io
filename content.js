@@ -7,7 +7,7 @@ window.I18N = {
     heroKicker: "Астрологія простими словами",
     heroTitle: "Карта неба — як мова, яку можна навчитися читати",
     heroText: "Тут — спокійні та зрозумілі матеріали про астрологію: що таке натальна карта, як працюють прогнозні методи і чому небо цікаво спостерігати.",
-    heroBtn: "Читати новини",
+    heroBtn: "Замовити роботу",
     aboutTitle: "Що таке астрологія",
     aboutText: "Астрологія — давня традиція, що зіставляє положення планет на небі з подіями та характером людини. Це не наука в сучасному розумінні, а система символів і спостережень, якою люди користуються тисячі років. Її можна сприймати як мову для розмови про час, вибір і власні риси.",
     aboutCards: [
@@ -62,7 +62,7 @@ window.I18N = {
     heroKicker: "Астрология простыми словами",
     heroTitle: "Карта неба — как язык, который можно научиться читать",
     heroText: "Здесь — спокойные и понятные материалы об астрологии: что такое натальная карта, как работают прогнозные методы и чем интересно наблюдать за небом.",
-    heroBtn: "Читать новости",
+    heroBtn: "Заказать работу",
     aboutTitle: "Что такое астрология",
     aboutText: "Астрология — древняя традиция, которая сопоставляет положения планет на небе с событиями и характером человека. Это не наука в современном понимании, а система символов и наблюдений, которой люди пользуются тысячи лет. Её можно воспринимать как язык для разговора о времени, выборе и собственных чертах.",
     aboutCards: [
@@ -117,7 +117,7 @@ window.I18N = {
     heroKicker: "Astrology in plain words",
     heroTitle: "The sky map is a language you can learn to read",
     heroText: "Calm, clear material about astrology: what a natal chart is, how forecasting methods work, and why the sky is worth watching.",
-    heroBtn: "Read the news",
+    heroBtn: "Order a reading",
     aboutTitle: "What is astrology",
     aboutText: "Astrology is an ancient tradition that links the positions of the planets with events and with a person's character. It is not science in the modern sense, but a system of symbols and observations that people have used for thousands of years. You can think of it as a language for talking about time, choices and your own traits.",
     aboutCards: [
