@@ -117,7 +117,7 @@ window.I18N = {
     heroKicker: "Astrology in plain words",
     heroTitle: "The sky map is a language you can learn to read",
     heroText: "Calm, clear material about astrology: what a natal chart is, how forecasting methods work, and why the sky is worth watching.",
-    heroBtn: "Order a reading",
+    heroBtn: "Order a report",
     aboutTitle: "What is astrology",
     aboutText: "Astrology is an ancient tradition that links the positions of the planets with events and with a person's character. It is not science in the modern sense, but a system of symbols and observations that people have used for thousands of years. You can think of it as a language for talking about time, choices and your own traits.",
     aboutCards: [
@@ -142,7 +142,7 @@ window.I18N = {
       ["Rectification", "Finding the birth time from life events."]
     ],
     navOrder: "Order",
-    orderTitle: "Order a reading",
+    orderTitle: "Order a report",
     orderText: "Individual astrology work: a natal chart, a forecast for a period, birth time rectification. Choose the areas you are interested in; the price depends on how many there are.",
     orderTypes: ["Work and career", "Finances", "Family", "Relationships", "Health", "Learning and growth", "Relocation and travel", "Character and potential", "General forecast"],
     priceLabel: "Price",
