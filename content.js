@@ -174,6 +174,20 @@ window.I18N = {
 // kind: "sky" (небесное событие, расчёт) | "culture" (культура и исследования). test: true — тестовая запись.
 window.NEWS = [
   {
+    date: "2026-12-21",
+    kind: "sky",
+    title: {
+      uk: "Повня 24 грудня: Місяць у Раку навпроти Сонця в Козерозі",
+      ru: "Полнолуние 24 декабря: Луна в Раке напротив Солнца в Козероге",
+      en: "Full moon on 24 December: the Moon in Cancer opposite the Sun in Capricorn"
+    },
+    text: {
+      uk: "За розрахунками, повня настане 24 грудня о 03:28 за київським часом. Місяць у цей момент перебуватиме приблизно на 2° Раку, а Сонце, яке нещодавно перейшло в Козеріг, опиниться на протилежному боці неба.\n\nЦе перша повня після зимового сонцестояння. Невдовзі, 25 грудня о 20:22 за київським часом, Меркурій також перейде в Козеріг, тож наприкінці місяця небо описують насамперед через пару знаків Рак і Козеріг.\n\nВ астрологічній традиції повня вважається моментом кульмінації місячного циклу, а вісь Рак — Козеріг пов'язують із темами дому, родини, опори й відповідальності. Це мова символів і культурна традиція, а не наукове твердження; для спостерігача ж повня — просто нагода подивитися на яскравий Місяць у зимовому небі.",
+      ru: "По расчётам, полнолуние наступит 24 декабря в 03:28 по киевскому времени. Луна в этот момент будет примерно на 2° Рака, а Солнце, недавно вошедшее в Козерог, окажется на противоположной стороне неба.\n\nЭто первое полнолуние после зимнего солнцестояния. Вскоре, 25 декабря в 20:22 по киевскому времени, Меркурий тоже перейдёт в Козерог, так что в конце месяца небо описывают прежде всего через пару знаков Рак и Козерог.\n\nВ астрологической традиции полнолуние считается моментом кульминации лунного цикла, а ось Рак — Козерог связывают с темами дома, семьи, опоры и ответственности. Это язык символов и культурная традиция, а не научное утверждение; для наблюдателя же полнолуние — просто повод взглянуть на яркую Луну в зимнем небе.",
+      en: "According to calculations, the full moon arrives on 24 December at 03:28 Kyiv time. At that moment the Moon is at about 2° of Cancer, while the Sun, which recently entered Capricorn, sits on the opposite side of the sky.\n\nIt is the first full moon after the winter solstice. Shortly afterwards, on 25 December at 20:22 Kyiv time, Mercury also moves into Capricorn, so the sky at the end of the month is described mostly through the pair of signs Cancer and Capricorn.\n\nIn the astrological tradition the full moon is seen as the culmination of the lunar cycle, and the Cancer–Capricorn axis is linked with themes of home, family, support and responsibility. This is a language of symbols and a cultural tradition, not a scientific claim; for an observer, a full moon is simply a good occasion to look at a bright Moon in the winter sky."
+    }
+  },
+  {
     date: "2026-12-19",
     kind: "culture",
     title: {
