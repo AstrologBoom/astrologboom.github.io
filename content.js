@@ -174,6 +174,20 @@ window.I18N = {
 // kind: "sky" (небесное событие, расчёт) | "culture" (культура и исследования). test: true — тестовая запись.
 window.NEWS = [
   {
+    date: "2026-12-25",
+    kind: "sky",
+    title: {
+      uk: "Меркурій входить у Козеріг 25 грудня: далі — Венера й новий місяць 7 січня",
+      ru: "Меркурий входит в Козерог 25 декабря: далее — Венера и новолуние 7 января",
+      en: "Mercury enters Capricorn on 25 December, with Venus and a new moon on 7 January ahead"
+    },
+    text: {
+      uk: "За розрахунками, Меркурій перейде в знак Козерога 25 грудня о 20:22 за київським часом. Так планета, що в астрології символізує мислення, мовлення й обмін інформацією, опиниться в тому ж знаку, що й Сонце.\n\nНаступні події неба: 7 січня 2027 року о 10:53 за київським часом Венера перейде в Стрілець, а того ж дня о 22:24 настане новий місяць приблизно на 17° Козерога.\n\nВ астрологічній традиції Меркурій у Козерозі асоціюють зі стриманим, діловим і поміркованим стилем мислення: планування, структура, точність формулювань. Це мова символів і культурна традиція, а не наукове твердження; для спостерігачів же це просто ще один рух планети по ескліптиці, який можна простежити за календарем.",
+      ru: "По расчётам, Меркурий перейдёт в знак Козерога 25 декабря в 20:22 по киевскому времени. Планета, которая в астрологии символизирует мышление, речь и обмен информацией, окажется в том же знаке, что и Солнце.\n\nСледующие события неба: 7 января 2027 года в 10:53 по киевскому времени Венера перейдёт в Стрелец, а в тот же день в 22:24 наступит новолуние примерно на 17° Козерога.\n\nВ астрологической традиции Меркурий в Козероге связывают со сдержанным, деловым и взвешенным стилем мышления: планирование, структура, точность формулировок. Это язык символов и культурная традиция, а не научное утверждение; для наблюдателей же это просто ещё одно движение планеты по эклиптике, которое можно проследить по календарю.",
+      en: "According to calculations, Mercury moves into the sign of Capricorn on 25 December at 20:22 Kyiv time. The planet that astrology associates with thinking, speech and the exchange of information will then share a sign with the Sun.\n\nNext in the sky calendar: on 7 January 2027 at 10:53 Kyiv time Venus enters Sagittarius, and the same day at 22:24 a new moon falls at about 17° of Capricorn.\n\nIn the astrological tradition, Mercury in Capricorn is linked with a reserved, practical and measured style of thinking: planning, structure, precise wording. This is a language of symbols and a cultural tradition, not a scientific claim; for observers it is simply another planetary move along the ecliptic that can be followed in the calendar."
+    }
+  },
+  {
     date: "2026-12-21",
     kind: "sky",
     title: {
