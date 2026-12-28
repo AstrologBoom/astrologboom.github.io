@@ -174,6 +174,20 @@ window.I18N = {
 // kind: "sky" (небесное событие, расчёт) | "culture" (культура и исследования). test: true — тестовая запись.
 window.NEWS = [
   {
+    date: "2026-12-28",
+    kind: "sky",
+    title: {
+      uk: "Марс стає ретроградним 10 січня 2027 року на 10° Діви",
+      ru: "Марс становится ретроградным 10 января 2027 года на 10° Девы",
+      en: "Mars turns retrograde on 10 January 2027 at about 10° Virgo"
+    },
+    text: {
+      uk: "За розрахунками, 10 січня 2027 року о 14:59 за київським часом Марс зупиниться й перейде до ретроградного руху. Станція припадає приблизно на 10° Діви.\n\nУ цей день на небі видно уявний зворотний рух планети серед зірок: це оптичний ефект, що виникає через відносний рух Землі та Марса по орбітах. Раніше, 7 січня, на небі відбудуться ще дві події: о 10:53 Венера перейде в Стрілець, а о 22:24 настане новий місяць приблизно на 17° Козерога (час київський).\n\nВ астрологічній традиції Марс символізує дію, енергію та наполегливість, а його ретроградні періоди прийнято пов'язувати з переглядом планів і поверненням до відкладених справ. Це мова символів і культурна традиція, а не наукове твердження.",
+      ru: "По расчётам, 10 января 2027 года в 14:59 по киевскому времени Марс остановится и перейдёт к ретроградному движению. Станция приходится примерно на 10° Девы.\n\nВ этот день на небе виден кажущийся обратный ход планеты среди звёзд: это оптический эффект, возникающий из-за относительного движения Земли и Марса по орбитам. Раньше, 7 января, небо ждут ещё два события: в 10:53 Венера перейдёт в Стрелец, а в 22:24 наступит новолуние примерно на 17° Козерога (время киевское).\n\nВ астрологической традиции Марс символизирует действие, энергию и настойчивость, а его ретроградные периоды принято связывать с пересмотром планов и возвращением к отложенным делам. Это язык символов и культурная традиция, а не научное утверждение.",
+      en: "According to calculations, on 10 January 2027 at 14:59 Kyiv time Mars comes to a stop and turns to retrograde motion. The station falls at about 10° of Virgo.\n\nOn that day the planet begins an apparent backward drift against the stars: an optical effect caused by the relative motion of Earth and Mars along their orbits. Earlier, on 7 January, two other events are due: at 10:53 Venus enters Sagittarius, and at 22:24 a new moon falls at about 17° of Capricorn (Kyiv time).\n\nIn the astrological tradition Mars stands for action, energy and persistence, and its retrograde periods are customarily linked with revising plans and returning to unfinished matters. This is a language of symbols and a cultural tradition, not a scientific claim."
+    }
+  },
+  {
     date: "2026-12-25",
     kind: "sky",
     title: {
