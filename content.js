@@ -174,6 +174,20 @@ window.I18N = {
 // kind: "sky" (небесное событие, расчёт) | "culture" (культура и исследования). test: true — тестовая запись.
 window.NEWS = [
   {
+    date: "2026-12-30",
+    kind: "sky",
+    title: {
+      uk: "Венера входить у Стрільця 7 січня, а ввечері — новий місяць у Козерозі",
+      ru: "Венера входит в Стрельца 7 января, а вечером — новолуние в Козероге",
+      en: "Venus enters Sagittarius on 7 January, followed that evening by a new moon in Capricorn"
+    },
+    text: {
+      uk: "За розрахунками, 7 січня 2027 року о 10:53 за київським часом Венера перейде в знак Стрільця. Того ж дня о 22:24 за київським часом настане новий місяць: Місяць і Сонце зійдуться приблизно на 17° Козерога.\n\nОтже, на одну добу припадають зміна знака однією з найшвидших планет і початок нового лунного циклу. Через три дні, 10 січня, Марс зупиниться й перейде до ретроградного руху, тож початок січня насичений небесними подіями.\n\nВ астрологічній традиції Венеру пов'язують з цінностями, смаком і стосунками, а Стрілець — з далекими обріями, ученням і подорожами. Новий місяць у Козерозі традиційно асоціюють з темами структури та довгих задумів. Це мова символів і культурна традиція, а не наукове твердження чи прогноз.",
+      ru: "По расчётам, 7 января 2027 года в 10:53 по киевскому времени Венера перейдёт в знак Стрельца. В тот же день в 22:24 по киевскому времени наступит новолуние: Луна и Солнце сойдутся примерно на 17° Козерога.\n\nТаким образом, на одни сутки приходятся смена знака одной из самых быстрых планет и начало нового лунного цикла. Через три дня, 10 января, Марс остановится и перейдёт к ретроградному движению, так что начало января насыщено небесными событиями.\n\nВ астрологической традиции Венеру связывают с ценностями, вкусом и отношениями, а Стрельца — с дальними горизонтами, учением и путешествиями. Новолуние в Козероге традиционно ассоциируют с темами структуры и долгих замыслов. Это язык символов и культурная традиция, а не научное утверждение или прогноз.",
+      en: "According to calculations, on 7 January 2027 at 10:53 Kyiv time Venus moves into the sign of Sagittarius. The same day at 22:24 Kyiv time the new moon occurs, with the Moon and Sun meeting at about 17° of Capricorn.\n\nSo one day brings both a sign change by one of the fastest planets and the start of a new lunar cycle. Three days later, on 10 January, Mars stops and turns retrograde, which makes the start of January busy in the sky.\n\nIn the astrological tradition Venus is linked with values, taste and relationships, and Sagittarius with distant horizons, learning and travel. A new moon in Capricorn is traditionally associated with themes of structure and long-term plans. This is a language of symbols and a cultural tradition, not a scientific claim or a forecast."
+    }
+  },
+  {
     date: "2026-12-28",
     kind: "sky",
     title: {
