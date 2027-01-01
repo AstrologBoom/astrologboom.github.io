@@ -174,6 +174,20 @@ window.I18N = {
 // kind: "sky" (небесное событие, расчёт) | "culture" (культура и исследования). test: true — тестовая запись.
 window.NEWS = [
   {
+    date: "2027-01-01",
+    kind: "sky",
+    title: {
+      uk: "Меркурій входить в Водолія 13 січня: початок нового етапу для планети думки",
+      ru: "Меркурий входит в Водолея 13 января: новый этап для планеты мысли",
+      en: "Mercury enters Aquarius on 13 January, a new sign for the planet of thought"
+    },
+    text: {
+      uk: "За розрахунками, 13 січня 2027 року о 08:05 за київським часом Меркурій перейде зі знака Козерога в знак Водолія. Меркурій — найшвидша з видимих планет, тому знаки він змінює досить часто.\n\nЗа три дні до цього, 10 січня, Марс зупиниться й перейде до ретроградного руху, а 7 січня відбудуться вхід Венери в Стрільця та новий місяць. Вхід Меркурія в Водолія завершує цей насичений небесними подіями відрізок початку січня.\n\nВ астрологічній традиції Меркурій пов'язують з мовленням, навчанням, обміном інформацією та способом мислення, а Водолія — з ідеями, спільнотами та відкритістю до нового. Це мова символів і культурна традиція, а не наукове твердження чи прогноз.",
+      ru: "По расчётам, 13 января 2027 года в 08:05 по киевскому времени Меркурий перейдёт из знака Козерога в знак Водолея. Меркурий — самая быстрая из видимых планет, поэтому знаки он меняет довольно часто.\n\nЗа три дня до этого, 10 января, Марс остановится и перейдёт к ретроградному движению, а 7 января произойдут вход Венеры в Стрельца и новолуние. Вход Меркурия в Водолея завершает этот насыщенный небесными событиями отрезок начала января.\n\nВ астрологической традиции Меркурий связывают с речью, обучением, обменом информацией и способом мышления, а Водолея — с идеями, сообществами и открытостью новому. Это язык символов и культурная традиция, а не научное утверждение или прогноз.",
+      en: "According to calculations, on 13 January 2027 at 08:05 Kyiv time Mercury moves from Capricorn into Aquarius. Mercury is the fastest of the visible planets, so it changes signs fairly often.\n\nThree days earlier, on 10 January, Mars stops and turns retrograde, and on 7 January Venus enters Sagittarius and a new moon occurs. Mercury's entry into Aquarius closes this busy stretch of early January in the sky.\n\nIn the astrological tradition Mercury is linked with speech, learning, the exchange of information and ways of thinking, and Aquarius with ideas, communities and openness to the new. This is a language of symbols and a cultural tradition, not a scientific claim or a forecast."
+    }
+  },
+  {
     date: "2026-12-30",
     kind: "sky",
     title: {
